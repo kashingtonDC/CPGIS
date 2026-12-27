@@ -23,6 +23,11 @@
   background-color: rgba(76, 175, 80, 0.1);
 }
 
+/* Center the title at the top of each topic box */
+.md-typeset .topic-box > h4 {
+  text-align: center;
+}
+
 /* Map container styling */
 #map {
   border: 2px solid #ddd;
@@ -37,6 +42,171 @@
   display: block;
   overflow-x: auto;
   font-size: 0.9em;
+}
+
+/* Interactive ring of circles (built by assets/ring.js) */
+.ring {
+  --ring-0: #bfe5dc;
+  --ring-1: #ffd9c7;
+  --ring-2: #fbe6a6;
+  --ring-3: #c9e0f7;
+  --ring-4: #dfd3f3;
+}
+
+.ring.ready {
+  position: relative;
+  width: min(100%, 33rem);
+  aspect-ratio: 1;
+  margin: 1.5rem auto;
+}
+
+.ring.ready::before {
+  content: "";
+  position: absolute;
+  inset: 11.5%;
+  border: 3px dotted var(--md-default-fg-color--lighter);
+  border-radius: 50%;
+}
+
+.ring-circle {
+  position: absolute;
+  left: calc(50% + var(--x) * 38.5%);
+  top: calc(50% + var(--y) * 38.5%);
+  width: 23%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--ring-color);
+  color: #263238;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ring-icon {
+  font-size: 1.7rem;
+  line-height: 1.3;
+}
+
+.ring-circle:hover,
+.ring-circle[aria-expanded="true"] {
+  transform: translate(-50%, -50%) scale(1.12);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+}
+
+.ring-circle:focus-visible {
+  outline: 3px solid var(--md-primary-fg-color);
+  outline-offset: 3px;
+}
+
+.ring-center {
+  position: absolute;
+  inset: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--ring-color, var(--md-default-bg-color));
+  transition: background 0.2s;
+}
+
+.ring.has-active .ring-center {
+  color: #263238;
+}
+
+.ring-start {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-size: 0.75rem;
+}
+
+.ring-start strong {
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
+.ring.ready .ring-part,
+.ring.has-active .ring-start {
+  display: none;
+}
+
+.ring.ready .ring-part.active {
+  display: block;
+  width: 80%;
+  font-size: 0.66rem;
+  line-height: 1.4;
+}
+
+.md-typeset .ring.ready .ring-part h4 {
+  margin: 0 0 0.2rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.md-typeset .ring.ready .ring-part p {
+  margin: 0 0 0.3rem;
+  text-align: center;
+}
+
+.md-typeset .ring.ready .ring-part ul {
+  margin: 0;
+}
+
+.md-typeset .ring.ready .ring-part li {
+  margin: 0 0 0.1rem 0.8rem;
+}
+
+/* On phones: circles in rows, with the details in a box underneath */
+@media (max-width: 44em) {
+  .ring.ready {
+    aspect-ratio: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.7rem;
+  }
+
+  .ring.ready::before {
+    display: none;
+  }
+
+  .ring-circle {
+    position: static;
+    width: 5.2rem;
+    transform: none;
+    font-size: 0.7rem;
+  }
+
+  .ring-circle:hover,
+  .ring-circle[aria-expanded="true"] {
+    transform: scale(1.06);
+  }
+
+  .ring-center {
+    position: static;
+    width: 100%;
+    min-height: 11.5rem;
+    padding: 0.8rem;
+    border-radius: 0.8rem;
+  }
+
+  .ring.ready .ring-part.active {
+    width: 100%;
+    font-size: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring-circle,
+  .ring-center {
+    transition: none;
+  }
 }
 
 /* Improve image styling */
@@ -62,4 +232,26 @@
   letter-spacing: -0.01em;
   line-height: 1.5;
   margin: 1.6em 0 0.8em;
+}
+
+/* Rounded, tinted box around a subtopic. The tint follows the site's main color.
+   Usage in markdown (indent everything in the box by 4 spaces):
+   !!! topic-box ""
+
+       #### Heading text { .look-h3 }  */
+.md-typeset .admonition.topic-box {
+  border: none;
+  border-radius: 0.6rem;
+  box-shadow: none;
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 8%, var(--md-default-bg-color));
+  font-size: inherit;
+  padding: 1rem 1.2rem;
+}
+
+.md-typeset .topic-box > :first-child {
+  margin-top: 0;
+}
+
+.md-typeset .topic-box > :last-child {
+  margin-bottom: 0;
 }

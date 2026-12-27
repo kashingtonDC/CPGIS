@@ -57,14 +57,22 @@ Many of the world's most pressing challenges have a geographic component:
 
 A complete GIS consists of five key components working together:
 
-#### 1. 🗄️ Data { .look-h3 }
+<div class="ring" data-title="GIS" markdown>
+
+<div class="ring-part" data-icon="🗄️" markdown>
+
+#### Data { .look-h3 }
 
 The foundation of GIS - spatial and attribute information about features on Earth:
 
 - **Spatial data**: Locations, shapes, and relationships (where things are)
 - **Attribute data**: Characteristics and properties (what things are)
 
-#### 2. 👥 People { .look-h3 }
+</div>
+
+<div class="ring-part" data-icon="👥" markdown>
+
+#### People { .look-h3 }
 
 GIS specialists, analysts, developers, and users who:
 
@@ -73,7 +81,11 @@ GIS specialists, analysts, developers, and users who:
 - Perform spatial analysis
 - Make decisions based on GIS outputs
 
-#### 3. ⚙️ Methods { .look-h3 }
+</div>
+
+<div class="ring-part" data-icon="⚙️" markdown>
+
+#### Methods { .look-h3 }
 
 Procedures and workflows for:
 
@@ -82,7 +94,11 @@ Procedures and workflows for:
 - Cartographic design principles
 - Quality control and validation
 
-#### 4. 💻 Hardware { .look-h3 }
+</div>
+
+<div class="ring-part" data-icon="💻" markdown>
+
+#### Hardware { .look-h3 }
 
 Physical computing equipment:
 
@@ -92,7 +108,11 @@ Physical computing equipment:
 - Drones and satellite platforms
 - Mobile devices
 
-#### 5. 📦 Software { .look-h3 }
+</div>
+
+<div class="ring-part" data-icon="📦" markdown>
+
+#### Software { .look-h3 }
 
 Applications that provide GIS functionality:
 
@@ -100,6 +120,12 @@ Applications that provide GIS functionality:
 - Web GIS (ArcGIS Online, Google Earth Engine)
 - Programming libraries (GDAL, Shapely, GeoPandas)
 - Database management systems (PostgreSQL/PostGIS)
+
+</div>
+
+</div>
+
+<script src="../assets/ring.js"></script>
 
 !!! tip "All Five Components Required"
     A true GIS requires all five components. Software alone is not GIS - you need data, trained people, proper methods, and hardware to create a functional system.
@@ -149,29 +175,45 @@ You interact with GIS more than you might think:
 
 GIS tools can be incorporated into nearly every discipline in some way. While the four fields below are some of the most common users of GIS, these technologies also have the potential to streamline data sharing across agencies, scales, and sectors.
 
-#### Environmental Science
-- Habitat modeling and species distribution
-- Water quality monitoring
-- Climate change impacts
-- Forest inventory and change detection
+<div class="grid" markdown>
 
-#### Public Health
-- Disease outbreak tracking (COVID-19, Ebola)
-- Healthcare accessibility analysis
-- Environmental health risk assessment
-- Social determinants of health mapping
+!!! topic-box ""
 
-#### Business & Marketing
-- Site selection for new stores
-- Customer demographic analysis
-- Delivery route optimization
-- Market penetration studies
+    #### Environmental Science { .look-h3 }
 
-#### Natural Resources
-- Timber harvest planning
-- Wildlife corridor identification
-- Watershed management
-- Agricultural yield optimization
+    - Habitat modeling and species distribution
+    - Water quality monitoring
+    - Climate change impacts
+    - Forest inventory and change detection
+
+!!! topic-box ""
+
+    #### Public Health { .look-h3 }
+
+    - Disease outbreak tracking (COVID-19, Ebola)
+    - Healthcare accessibility analysis
+    - Environmental health risk assessment
+    - Social determinants of health mapping
+
+!!! topic-box ""
+
+    #### Business & Marketing { .look-h3 }
+
+    - Site selection for new stores
+    - Customer demographic analysis
+    - Delivery route optimization
+    - Market penetration studies
+
+!!! topic-box ""
+
+    #### Natural Resources { .look-h3 }
+
+    - Timber harvest planning
+    - Wildlife corridor identification
+    - Watershed management
+    - Agricultural yield optimization
+
+</div>
 
 !!! question "Think About It"
     What field are you studying or interested in? Think of one question in that field that depends on *where* something happens. How could GIS help answer it?
@@ -185,18 +227,21 @@ GIS tools can be incorporated into nearly every discipline in some way. While th
 Three fundamental ways we describe geography:
 
 **1. Location (Where)**
-   - *Absolute location*: Exact coordinates (34.0522° N, 118.2437° W)
-   - *Relative location*: Position relative to other features ("near downtown", "west of the river")
+
+- *Absolute location*: Exact coordinates (34.0522° N, 118.2437° W)
+- *Relative location*: Position relative to other features ("near downtown", "west of the river")
 
 **2. Direction (Which way)**
-   - Cardinal directions (N, S, E, W)
-   - Bearings and azimuths (0-360°)
-   - Relative directions ("towards the coast")
+
+- Cardinal directions (N, S, E, W)
+- Bearings and azimuths (0-360°)
+- Relative directions ("towards the coast")
 
 **3. Space (How much area)**
-   - Distance between features
-   - Area of regions
-   - Spatial extent and scale
+
+- Distance between features
+- Area of regions
+- Spatial extent and scale
 
 #### The Geographic Perspective { .look-h3 }
 
