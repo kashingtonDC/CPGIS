@@ -116,4 +116,43 @@ For this course we will make use of a variety of plugins to add features and too
 
 ✅ If yes, you're ready! [:octicons-arrow-right-24: Set up your file system](../getting-started/storage-and-file-management.md)
 
+---
 
+## Additional Software (Optional but Useful)
+
+#### Text Editor { .look-h3 }
+
+For working with code or data files:
+
+- **VS Code**: [code.visualstudio.com](https://code.visualstudio.com/) (recommended)
+- **Notepad++**: Windows only
+- **Sublime Text**: Cross-platform
+
+#### Python Setup (For Advanced Users) { .look-h3 }
+
+Some labs may include optional Python exercises:
+
+```bash
+# Install Anaconda (includes Python + data science libraries)
+# Download from: https://www.anaconda.com/download
+
+# Create GIS environment
+conda create -n gis python=3.11
+conda activate gis
+conda install -c conda-forge geopandas rasterio folium
+```
+
+Useful Python GIS libraries:
+
+- **GeoPandas**: Vector data manipulation
+- **Rasterio**: Raster data I/O
+- **Folium**: Interactive web maps
+- **Shapely**: Geometric operations
+
+#### GDAL/OGR { .look-h3 }
+
+Command-line tools for geospatial data:
+
+- Included with QGIS
+- Separate install: [gdal.org](https://gdal.org/)
+- Useful for batch processing
