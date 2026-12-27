@@ -33,6 +33,11 @@ At its core, GIS answers one fundamental question: **"Where?"**
 - Where is the disease spreading?
 - Where are the resources we need?
 
+<figure markdown>
+  ![Five stacked map layers of the same area: places, roads, water, elevation and land cover](../images/topic-images/topic-01/gis-layers.svg){ width="480" }
+  <figcaption>A GIS stores each kind of information as its own layer. Stacking the layers shows how they relate.</figcaption>
+</figure>
+
 #### The Power of "Where" { .look-h3 }
 
 Many of the world's most pressing challenges have a geographic component:
@@ -102,6 +107,11 @@ Applications that provide GIS functionality:
 ---
 
 ## Why is GIS Important?
+
+<figure markdown>
+  ![Animated world map showing snow cover and vegetation changing from January to December](../images/topic-images/topic-01/earth-seasons-nasa.gif){ width="640" }
+  <figcaption>GIS helps us monitor our planet. Watch the snow and vegetation change through the year. Imagery: <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/">NASA Blue Marble: Next Generation</a>.</figcaption>
+</figure>
 
 #### GIS in Everyday Life { .look-h3 }
 
@@ -214,6 +224,11 @@ Thinking geographically means:
 - **1854**: John Snow's cholera map (London) - early disease mapping
 - **1960s**: Computer mapping begins at Harvard Lab
 
+<figure markdown>
+  ![Black and white 1854 street map of Soho, London, with black bars marking cholera deaths](../images/topic-images/topic-01/snow-cholera-map-1854.png){ width="520" }
+  <figcaption>John Snow's 1854 map. Each black bar marks a cholera death. They cluster around the Broad Street water pump, which pointed to contaminated water as the cause. Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
 #### The Digital Revolution { .look-h3 }
 - **1960s**: Canada develops first operational GIS (CGIS)
 - **1980s**: Desktop GIS emerges (ArcInfo, GRASS)
@@ -239,6 +254,11 @@ GIS helps answer five fundamental types of questions:
 #### 3. **Trend Questions** { .look-h3 }
 "What has changed over time?"
 <br>*Example: How has urban sprawl changed over 20 years?*
+
+<figure markdown>
+  ![Animated satellite images of the Aral Sea shrinking from 2000 to 2011](../images/topic-images/topic-01/aral-sea-2000-2011-nasa.gif){ width="480" }
+  <figcaption>The Aral Sea shrinking from 2000 to 2011. The thin black line is the approximate 1960 shoreline. Images: <a href="https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/">NASA Earth Observatory</a>.</figcaption>
+</figure>
 
 #### 4. **Pattern Questions** { .look-h3 }
 "What spatial patterns exist?"
