@@ -23,6 +23,11 @@
   background-color: rgba(76, 175, 80, 0.1);
 }
 
+/* Center the title at the top of each topic box */
+.md-typeset .topic-box > h4 {
+  text-align: center;
+}
+
 /* Map container styling */
 #map {
   border: 2px solid #ddd;
@@ -62,4 +67,26 @@
   letter-spacing: -0.01em;
   line-height: 1.5;
   margin: 1.6em 0 0.8em;
+}
+
+/* Rounded, tinted box around a subtopic. The tint follows the site's main color.
+   Usage in markdown (indent everything in the box by 4 spaces):
+   !!! topic-box ""
+
+       #### Heading text { .look-h3 }  */
+.md-typeset .admonition.topic-box {
+  border: none;
+  border-radius: 0.6rem;
+  box-shadow: none;
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 8%, var(--md-default-bg-color));
+  font-size: inherit;
+  padding: 1rem 1.2rem;
+}
+
+.md-typeset .topic-box > :first-child {
+  margin-top: 0;
+}
+
+.md-typeset .topic-box > :last-child {
+  margin-bottom: 0;
 }

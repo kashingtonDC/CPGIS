@@ -8,12 +8,12 @@
 ---
 
 ## Lab Preparation
- [:fontawesome-solid-download: Download Lab 2 Data](https://drive.google.com/drive/folders/1i2dlbAbyeRk6xbc8SNUn_4tNq5rCAsg5?usp=drive_link){ .md-button }
+ [:fontawesome-solid-download: Download Lab 2 data (.zip, 603 KB)](../data/lab-02/SPR_data.zip){ .md-button download="SPR_data.zip" }
 
-1. Download the lab data from Google Drive using the link above
+1. Download the lab data using the button above
 2. Place the data in a new folder in your OneDrive for this lab ~/OneDrive/GIS_Courses/Labs/Lab-02. 
 3. Unzip the Data file.
-    - On windows, right click the SPR_Data.zip file and choose "Extract All". 
+    - On windows, right click the SPR_data.zip file and choose "Extract All". 
     - On mac, double click the .zip file to extract.
 4. Create a new map project in QGIS or ArcGIS and save it to your Lab-02 folder
 
