@@ -50,6 +50,9 @@ A curated collection of learning resources to supplement this course.
 ## Communities & Forums
 
 ### Get Help
+- [QGIS Documentation](https://docs.qgis.org/) - Official user manual
+- [ArcGIS Pro Documentation](https://pro.arcgis.com/en/pro-app/latest/help/main/welcome-to-the-arcgis-pro-app-help.htm) - Official help
+- [Esri Community](https://community.esri.com/) - Official ArcGIS user forums
 - [GIS Stack Exchange](https://gis.stackexchange.com/) - Q&A for GIS professionals
 - [Reddit r/gis](https://www.reddit.com/r/gis/) - Active GIS community
 - [Reddit r/qgis](https://www.reddit.com/r/QGIS/) - QGIS-specific help
