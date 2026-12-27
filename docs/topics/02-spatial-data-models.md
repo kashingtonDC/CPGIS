@@ -1,12 +1,10 @@
 # Topic 2: Spatial Data Models and Formats
 
-## Overview
-
 Now that you understand what GIS is, it's time to learn how spatial information is represented and stored in a GIS. Understanding spatial data formats is fundamental to everything else you'll do with GIS!
 
 ---
 
-## Learning Objectives
+#### Learning Objectives { .look-h3 }
 
 By the end of this topic, you should be able to:
 
@@ -26,19 +24,29 @@ To represent the Real World in GIS, we must abstract our buildings, roads, envir
 
 GIS uses two primary data models to represent data:
 
-1. **Vector Data**
-Discrete features with defined boundaries
+<div class="grid" markdown>
+
+!!! topic-box ""
+
+    #### 1. Vector Data { .look-h3 }
+
+    Discrete features with defined boundaries
 
     - Distinct objects, or **features** are represented with exact locations and shapes
     - Can add attributes to categorize each feature
     - Examples: buildings, roads, or administrative boundaries
-    
-2. **Raster Data**
-Continuous surfaces as a grid of cells
+
+!!! topic-box ""
+
+    #### 2. Raster Data { .look-h3 }
+
+    Continuous surfaces as a grid of cells
 
     - Data is split into **cells** that each have a value
     - Ideal for representing conditions across a large area
     - Examples: elevation, temperature, or rainfall
+
+</div>
 
 Think of it this way:
 
@@ -58,8 +66,6 @@ Think of it this way:
     | Elevation | Raster (continuous) |
     | Land Usage | Raster (discrete) |
 
-    
-
 ---
 
 ## Vector Data Model
@@ -70,8 +76,8 @@ Vector data represents geographic features using [**geometric primitives**](http
 
 **File formats:** .gpkg, .geojson, .dwg, .kml, .shp(.shx, .dbf, .prj, etc.)
 
+#### Vector Geometry { .look-h3 }
 
-### Vector Geometry
 Vector Data is Represented with 3 main geometry types:
 
 **1. Points:** Represent discrete locations with X, Y (and sometimes Z) coordinates.
@@ -80,56 +86,65 @@ Vector Data is Represented with 3 main geometry types:
 
 **3. Polygons:** Closed shapes representing areas, defined by connected lines.
 
-### Points
+!!! topic-box ""
 
-**Used for:**
+    #### Points { .look-h3 }
 
-- Sampling locations
-- GPS waypoints
-- Trees in an inventory
-- Fire hydrants
-- Weather stations
+    **Used for:**
 
-!!! example "Real World Point Data"
+    - Sampling locations
+    - GPS waypoints
+    - Trees in an inventory
+    - Fire hydrants
+    - Weather stations
+
+    **Real World Point Data**
+
     A dataset of coffee shops on Yelp where each point has:
-    
+
     - **Geometry**: Latitude/Longitude coordinates for each shop location
     - **Attributes**: Shop name, hours, rating, price level
 
+!!! topic-box ""
 
-### Lines
+    #### Lines { .look-h3 }
 
-Sequences of connected points forming paths or linear features.
+    Sequences of connected points forming paths or linear features.
 
-**Use Cases:**
+    **Use Cases:**
 
-- Roads and highways
-- Rivers and streams
-- Power lines
-- Trails
-- Political boundaries (when shown as lines)
+    - Roads and highways
+    - Rivers and streams
+    - Power lines
+    - Trails
+    - Political boundaries (when shown as lines)
 
-!!! example "Real World Line Data"
+    **Real World Line Data**
+
     A roads dataset for google maps where each line has:
-    
+
     - **Geometry**: Series of coordinate pairs forming the road centerline
     - **Attributes**: Road name, speed limit, number of lanes, surface type
 
-### Polygons
-Closed shapes representing areas, defined by connected lines.
+!!! topic-box ""
 
-**Use Cases:**
+    #### Polygons { .look-h3 }
 
-- Parcel boundaries
-- Lakes and water bodies
-- Census Tracts
-- Land use zones
-- Building footprints
-- Administrative boundaries 
+    Closed shapes representing areas, defined by connected lines.
 
-!!! example "Real World Polygon Data"
+    **Use Cases:**
+
+    - Parcel boundaries
+    - Lakes and water bodies
+    - Census Tracts
+    - Land use zones
+    - Building footprints
+    - Administrative boundaries 
+
+    **Real World Polygon Data**
+
     A land parcels dataset where each polygon has:
-    
+
     - **Geometry**: Coordinates defining the property boundary of each parcel
     - **Attributes**: Parcel ID, owner, area, zoning, assessed value
 
@@ -143,24 +158,27 @@ Raster data divides space into a regular **grid of cells (pixels)**, where each 
 
 **File Formats:** .tiff, .tif, .bmp, etc.
 
-### Key Raster Concepts
+!!! topic-box ""
 
-**Cell Size (Spatial Resolution)**
+    #### Key Raster Concepts { .look-h3 }
 
-The ground area covered by one pixel
-*Examples: 30m (Landsat), 10m (Sentinel), 1m (lidar)*
+    **Cell Size (Spatial Resolution)**
 
-**Extent**
-The geographic area covered by the entire grid
+    The ground area covered by one pixel
+    *Examples: 30m (Landsat), 10m (Sentinel), 1m (lidar)*
 
-**Value/DN (Digital Number)**
+    **Extent**
 
-The data stored in each cell
-*Could represent elevation, temperature, reflectance, land cover class, etc.*
+    The geographic area covered by the entire grid
 
-![Key Raster Concepts](../images/topic-images/topic-02/key-raster-concepts.png)
+    **Value/DN (Digital Number)**
 
-### Raster Data Types
+    The data stored in each cell
+    *Could represent elevation, temperature, reflectance, land cover class, etc.*
+
+    ![Key Raster Concepts](../images/topic-images/topic-02/key-raster-concepts.png)
+
+#### Raster Data Types { .look-h3 }
 
 Raster data can either represent **continuous or discrete** phenomena.
 
@@ -168,10 +186,10 @@ For example, the picture below shows a map of the NDVI or Normalized difference 
 
 ![NDVI Example](../images/topic-images/topic-02/NDVI-example.png)
 
-In this case, the rater represents a continuous data type, because each pixel is more or less red depending on how much vegetation is present.
+In this case, the raster represents a continuous data type, because each pixel is more or less red depending on how much vegetation is present.
 
+**Raster Data Storage Formats**
 
-**Raster Data Storage Formats**s
 | Type | Description | Discrete or Continuous |Example | 
 |------|-------------|-----------|---------|
 | **Integer** | Whole numbers only | Discrete |Soil Types, Land cover classes (1=forest, 2=water, etc.) |
@@ -196,10 +214,10 @@ In this case, the rater represents a continuous data type, because each pixel is
 !!! tip "You Can Convert Between Models"
     - **Vector → Raster**: "Rasterizing" - assigns cell values based on vector attributes
     - **Raster → Vector**: "Vectorizing" - creates features from cell patterns
-    
+
     ![Converting between Raster and Vector](../images/topic-images/topic-02/vector-to-raster-conversion.png)
 
-    Each time you convert between raster and vector, some data will be lost. You must use your judgement to weight the trade-offs!
+    Each time you convert between raster and vector, some data will be lost. You must use your judgement to weigh the trade-offs!
 
 ---
 
@@ -207,7 +225,7 @@ In this case, the rater represents a continuous data type, because each pixel is
 
 Both vector and raster data can have associated **attribute data** - information about each feature beyond just location.
 
-### Vector Attribute Tables
+#### Vector Attribute Tables { .look-h3 }
 
 Each row = one feature (point, line, or polygon)
 
@@ -221,7 +239,7 @@ Each column = one attribute
 | 2 | Santa Barbara | CA | 91,364 | $76,917 |
 | 3 | Monterey | CA | 28,575 | $68,456 |
 
-### Common Field (Column) Types
+#### Common Field (Column) Types { .look-h3 }
 
 | Data Type | Description | Example Values |
 |-----------|-------------|----------------|
@@ -231,7 +249,7 @@ Each column = one attribute
 | **Date** | Date/time values | 2025-03-15, 14:30:00 |
 | **Boolean** | True/False | True, False, 1, 0 |
 
-### Raster Attribute Tables (RATs)
+#### Raster Attribute Tables (RATs) { .look-h3 }
 
 For **categorical rasters**, each unique value can have attributes:
 
@@ -246,9 +264,9 @@ For **categorical rasters**, each unique value can have attributes:
 
 ## Data Storage Concepts
 
-### Single File vs. Multiple Files
+#### Single File vs. Multiple Files { .look-h3 }
 
-When saving data, many file formats save vector features layers and raster layers as one file. It is best to use these file formats, but you may runinto shapefiles that require 5 different files to work properly.
+When saving data, many file formats save vector features layers and raster layers as one file. It is best to use these file formats, but you may run into shapefiles that require 5 different files to work properly.
 
 | File Structure | Format | Extension(s) | Layer Type |
 |---|---|---|---|
@@ -259,10 +277,10 @@ When saving data, many file formats save vector features layers and raster layer
 | Multiple Files | Shapefile | `.shp`, `.shx`, `.dbf`, `.prj` (minimum) | Vector |
 | Multiple Files | ERDAS Imagine | `.img` + `.ige` (auxiliary) | Raster |
 
-!!! warning "Note for Shapfiles"
-    It is important to know that Shapefiles require 4 or more sepearate files to open in GIS. You will need to keep all 4 of those file together to avoid errors.
+!!! warning "Note for Shapefiles"
+    It is important to know that Shapefiles require 4 or more separate files to open in GIS. You will need to keep all 4 of those files together to avoid errors.
 
-### Compression
+#### Compression { .look-h3 }
 
 Raster data can be **compressed** to reduce file size:
 
@@ -271,9 +289,7 @@ Raster data can be **compressed** to reduce file size:
 
 For analysis, always use lossless compression!
 
----
-
-## Metadata: Data About Data
+#### Metadata: Data About Data { .look-h3 }
 
 **Metadata** describes your spatial data:
 
@@ -297,31 +313,42 @@ Good metadata is essential for:
 
 Understanding whether your data represents **discrete** or **continuous** phenomena helps you choose the right model:
 
-### Discrete Phenomena
-**Definition**: Features with defined boundaries and distinct identities
+<div class="grid" markdown>
 
-**Examples:**
+!!! topic-box ""
 
-- Buildings
-- Roads
-- Political boundaries
-- Soil types (categorical)
+    #### Discrete Phenomena { .look-h3 }
 
-**Best Model**: Usually **vector**
+    **Definition**: Features with defined boundaries and distinct identities
 
-### Continuous Phenomena
-**Definition**: Features that vary smoothly across space without clear boundaries
+    **Examples:**
 
-**Examples:**
+    - Buildings
+    - Roads
+    - Political boundaries
+    - Soil types (categorical)
 
-- Elevation
-- Temperature
-- Air pollution
-- Rainfall
+    **Best Model**: Usually **vector**
 
-**Best Model**: Usually **raster**
+!!! topic-box ""
 
-### The Gray Area
+    #### Continuous Phenomena { .look-h3 }
+
+    **Definition**: Features that vary smoothly across space without clear boundaries
+
+    **Examples:**
+
+    - Elevation
+    - Temperature
+    - Air pollution
+    - Rainfall
+
+    **Best Model**: Usually **raster**
+
+</div>
+
+#### The Gray Area { .look-h3 }
+
 Some phenomena can be represented either way:
 
 - **Population density**: Raster surface OR census polygons with density values
@@ -336,7 +363,7 @@ Some phenomena can be represented either way:
 
 ---
 
-## Key Takeaways
+#### Key Takeaways { .look-h2 }
 
 <div class="admonition success" markdown>
 <p class="admonition-title"> Remember These Points</p>
@@ -352,7 +379,7 @@ Some phenomena can be represented either way:
 
 ---
 
-## Further Reading
+#### Further Reading { .look-h3 }
 
 - [QGIS Documentation: Vector Data](https://docs.qgis.org/3.28/en/docs/gentle_gis_introduction/vector_data.html)
 - [QGIS Documentation: Raster Data](https://docs.qgis.org/3.28/en/docs/gentle_gis_introduction/raster_data.html)
@@ -364,20 +391,24 @@ Some phenomena can be represented either way:
 
 !!! lab "Lab 2: Exploring Vector Data and Attribute Tables"
     In [Lab 2](../labs/lab02.md), you'll:
-    
+
     - Load different types of vector data (points, lines, polygons)
     - Explore attribute tables
     - Perform basic feature selection and queries
     - Add and edit attribute fields
     - Experiment with symbology based on attributes
-    
+
     **Time Required**: 2-3 hours
-    
+
+    [:fontawesome-solid-download: Download Lab 2 data (.zip, 603 KB)](../data/lab-02/SPR_data.zip){ .md-button download="SPR_data.zip" }
+
+    Vector layers from Cal Poly's Swanton Pacific Ranch, including land use, soils, streams, and parcels.
+
     [:octicons-arrow-right-24: Go to Lab 2](../labs/lab02.md)
 
 ---
 
-## Next Topic
+#### Next Topic { .look-h3 }
 
 Now that you understand spatial data models, let's explore how we reference locations on Earth:
 
